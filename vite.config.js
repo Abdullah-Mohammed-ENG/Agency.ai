@@ -9,5 +9,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react(), tailwindcss()],
-  base: '/Agenci.AI/'
+  base: '/Agency.ai/'
 })
